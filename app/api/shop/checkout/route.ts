@@ -13,6 +13,7 @@ import {
   shopEnvironmentTag,
 } from '@/lib/shop-env';
 import { geoHeaderExpected, isVisitorInShopCountry, visitorCountry } from '@/lib/shop-geo';
+import { buildShopVisitRecord } from '@/lib/shop-visit';
 import { stripe } from '@/lib/stripe';
 import { routing } from '@/routing';
 
@@ -72,7 +73,7 @@ export async function POST(request: NextRequest) {
   });
   if (blocked) return blocked;
 
-  let body: { packId?: unknown; accessoryQty?: unknown; locale?: unknown };
+  let body: { packId?: unknown; accessoryQty?: unknown; locale?: unknown; visit?: unknown };
   try {
     body = await request.json();
   } catch {
@@ -91,10 +92,11 @@ export async function POST(request: NextRequest) {
 
   // Same rule as the page. Enforced here too, because hiding the page alone
   // would leave the shop one direct POST away for anyone outside the list.
+  const country = visitorCountry(request.headers);
   if (
     !isVisitorInShopCountry({
       shopCountries: config.shopCountries,
-      country: visitorCountry(request.headers),
+      country,
       environment,
       headerExpected: geoHeaderExpected(),
     })
@@ -173,6 +175,12 @@ export async function POST(request: NextRequest) {
         shipping: null,
         countryCode: null,
         locale,
+        // Where the buyer came from, for analysing abandoned checkouts. Never
+        // used for pricing or gating. See lib/shop-visit.ts.
+        visit: buildShopVisitRecord(body.visit, {
+          country,
+          userAgent: request.headers.get('user-agent'),
+        }),
 
         stripe: { paymentIntentId: null, checkoutSessionId: null, receiptUrl: null },
 

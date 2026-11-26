@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useTranslations, useLocale } from 'next-intl';
 import { Link } from '@/routing';
+import { currentVisitPayload } from '@/lib/first-touch';
 
 interface Pack {
   id: string;
@@ -103,7 +104,12 @@ export default function ShopClient({
       const res = await fetch('/api/shop/checkout', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ packId: selectedPackId, accessoryQty, locale }),
+        body: JSON.stringify({
+          packId: selectedPackId,
+          accessoryQty,
+          locale,
+          visit: currentVisitPayload(),
+        }),
       });
       const json = await res.json().catch(() => ({}));
       if (!res.ok || !json?.url) {

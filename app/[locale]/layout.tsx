@@ -4,6 +4,7 @@ import { getMessages, setRequestLocale } from 'next-intl/server';
 import { routing } from '@/routing';
 import { fontClassName } from '../fonts';
 import { ShopAvailabilityProvider } from '../components/ShopAvailability';
+import { FirstTouchRecorder } from '../components/FirstTouchRecorder';
 
 /**
  * Prebuilds every page under [locale] once per language, so pages with no
@@ -38,6 +39,7 @@ export default async function LocaleLayout({
     <html lang={locale} suppressHydrationWarning>
       <body className={fontClassName}>
         <NextIntlClientProvider locale={locale} messages={messages}>
+          <FirstTouchRecorder />
           <ShopAvailabilityProvider>{children}</ShopAvailabilityProvider>
         </NextIntlClientProvider>
       </body>
