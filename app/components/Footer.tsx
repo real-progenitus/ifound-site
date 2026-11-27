@@ -12,7 +12,7 @@ export default function Footer() {
         <div className="grid grid-cols-3 gap-12">
           {/* Logo and Info */}
           <div className="flex flex-col items-start gap-3">
-            <div className="flex flex-col items-center gap-0 ml-11">
+            <div className="flex flex-col items-center gap-0 ms-11">
               <img src="/logopin.png" alt="Logo" width={80} height={80} className="object-contain" />
               <Link href="/" className="text-white text-3xl font-semibold -mt-2">
                 ifound
@@ -48,7 +48,7 @@ export default function Footer() {
           </div>
 
           {/* Quick Links and Support - Middle Column */}
-          <div className="flex gap-12 justify-center items-start self-center ml-auto max-[500px]:mr-8 min-[501px]:ml-0 max-[300px]:ml-0 max-[300px]:mr-0">
+          <div className="flex gap-12 justify-center items-start self-center ms-auto max-[500px]:me-8 min-[501px]:ms-0 max-[300px]:ms-0 max-[300px]:me-0">
             {/* Quick Links */}
             <div>
               <h3 className="text-white font-semibold text-lg mb-4">Quick Links</h3>

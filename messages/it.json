@@ -1,5 +1,7 @@
 {
   "nav": {
+    "home": "Home",
+    "map": "Mappa",
     "aboutUs": "Chi siamo",
     "privacyPolicy": "Informativa sulla Privacy",
     "becomePartner": "Diventa Partner",

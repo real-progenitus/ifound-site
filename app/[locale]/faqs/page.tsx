@@ -29,7 +29,7 @@ export default function FAQs() {
       <div className="w-full h-full min-h-screen bg-[#38B6FF] overflow-hidden flex flex-col min-[400px]:block min-[400px]:relative transition-all duration-500 ease-in-out">
         {/* Navigation */}
         <SiteNav align="start" links={[
-          { href: '/', label: 'Home' },
+          { href: '/', label: nav('home') },
           { href: '/about', label: nav('aboutUs') },
           { href: '/privacy', label: nav('privacyPolicy') }
         ]} />
@@ -48,9 +48,9 @@ export default function FAQs() {
                       <div key={index} className="bg-white rounded-lg overflow-hidden">
                         <button
                           onClick={() => toggleFAQ(index)}
-                          className="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-gray-50 transition-colors"
+                          className="w-full px-6 py-4 text-start flex items-center justify-between hover:bg-gray-50 transition-colors"
                         >
-                          <span className="text-lg font-semibold text-black pr-4">{t(`q${index}`)}</span>
+                          <span className="text-lg font-semibold text-black pe-4">{t(`q${index}`)}</span>
                           <svg
                             className={`w-6 h-6 text-[#38B6FF] flex-shrink-0 transition-transform ${
                               openIndex === index ? 'rotate-180' : ''

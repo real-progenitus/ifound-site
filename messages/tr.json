@@ -1,5 +1,7 @@
 {
   "nav": {
+    "home": "Ana Sayfa",
+    "map": "Harita",
     "aboutUs": "Hakkımızda",
     "privacyPolicy": "Gizlilik Politikası",
     "becomePartner": "Partner ol",

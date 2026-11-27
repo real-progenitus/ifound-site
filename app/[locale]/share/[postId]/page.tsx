@@ -87,8 +87,8 @@ export default async function SharePage({ params, searchParams }: PageProps) {
     <div className="min-h-screen font-sans">
       <div className="w-full min-h-screen bg-[#38B6FF] flex flex-col">
         <SiteNav links={[
-          { href: '/', label: 'Home' },
-          { href: '/map', label: 'Map' },
+          { href: '/', label: nav('home') },
+          { href: '/map', label: nav('map') },
           { href: '/about', label: nav('aboutUs') },
         ]} />
 

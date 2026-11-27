@@ -243,7 +243,7 @@ export default function CloakroomRegistration() {
           type="button"
           onClick={() => setShowExitModal(true)}
           aria-label={t('exitAriaLabel')}
-          className="absolute right-4 top-4 flex h-10 w-10 items-center justify-center rounded-full text-white/90 transition hover:bg-white/10"
+          className="absolute end-4 top-4 flex h-10 w-10 items-center justify-center rounded-full text-white/90 transition hover:bg-white/10"
         >
           <svg
             viewBox="0 0 24 24"

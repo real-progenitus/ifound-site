@@ -127,7 +127,7 @@ export default function PostDetailPanel({ post, markerScreenPos, onClose }: Post
             </div>
             <button
               onClick={onClose}
-              className="w-8 h-8 rounded-full flex items-center justify-center text-[#3A3B3E] shrink-0 -mr-1"
+              className="w-8 h-8 rounded-full flex items-center justify-center text-[#3A3B3E] shrink-0 -me-1"
               aria-label={t('close')}
             >
               <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -259,7 +259,7 @@ export default function PostDetailPanel({ post, markerScreenPos, onClose }: Post
             {/* Close button */}
             <button
               onClick={onClose}
-              className="absolute top-3 left-3 w-7 h-7 rounded-full bg-white/80 hover:bg-white flex items-center justify-center transition-colors z-10 shadow-sm"
+              className="absolute top-3 start-3 w-7 h-7 rounded-full bg-white/80 hover:bg-white flex items-center justify-center transition-colors z-10 shadow-sm"
             >
               <svg className="w-4 h-4 text-[#3A3B3E]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
@@ -268,7 +268,7 @@ export default function PostDetailPanel({ post, markerScreenPos, onClose }: Post
 
             {/* Promoted corner badge */}
             {post.isPromoted && (
-              <div className="absolute top-0 right-0 w-10 h-10 rounded-bl-2xl bg-[#F5A623] flex items-center justify-center z-10">
+              <div className="absolute top-0 end-0 w-10 h-10 rounded-es-2xl bg-[#F5A623] flex items-center justify-center z-10">
                 <FontAwesomeIcon icon={faCrown} className="w-4 h-4 text-white" />
               </div>
             )}

@@ -88,19 +88,19 @@ export default function SearchFloater({ value, onChange, onFlyTo }: SearchFloate
           }}
           onFocus={() => results.length > 0 && setShowResults(true)}
           placeholder={t('searchPlaceholder')}
-          className="w-full pl-4 pr-12 py-3 rounded-full bg-white shadow-lg text-base text-[#3A3B3E] placeholder:text-[#999] font-[Roboto] focus:outline-none focus:ring-2 focus:ring-[#009DE0]/40"
+          className="w-full ps-4 pe-12 py-3 rounded-full bg-white shadow-lg text-base text-[#3A3B3E] placeholder:text-[#999] font-[Roboto] focus:outline-none focus:ring-2 focus:ring-[#009DE0]/40"
         />
         {value ? (
           <button
             onClick={() => { onChange(''); setResults([]); setShowResults(false); }}
-            className="absolute right-3 top-1/2 -translate-y-1/2 w-8 h-8 flex items-center justify-center text-[#999] hover:text-[#555]"
+            className="absolute end-3 top-1/2 -translate-y-1/2 w-8 h-8 flex items-center justify-center text-[#999] hover:text-[#555]"
           >
             <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
             </svg>
           </button>
         ) : (
-          <div className="absolute right-3 top-1/2 -translate-y-1/2 w-8 h-8 flex items-center justify-center text-[#3A3B3E]">
+          <div className="absolute end-3 top-1/2 -translate-y-1/2 w-8 h-8 flex items-center justify-center text-[#3A3B3E]">
             <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
             </svg>
@@ -115,7 +115,7 @@ export default function SearchFloater({ value, onChange, onFlyTo }: SearchFloate
             <button
               key={i}
               onClick={() => handleSelect(r)}
-              className="w-full text-left px-4 py-3 text-sm text-[#3A3B3E] font-[Roboto] hover:bg-gray-50 border-b border-gray-100 last:border-0 flex items-center gap-2"
+              className="w-full text-start px-4 py-3 text-sm text-[#3A3B3E] font-[Roboto] hover:bg-gray-50 border-b border-gray-100 last:border-0 flex items-center gap-2"
             >
               <svg className="w-4 h-4 text-[#999] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />

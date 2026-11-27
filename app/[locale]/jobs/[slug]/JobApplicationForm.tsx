@@ -190,7 +190,7 @@ export default function JobApplicationForm({ slug, defaultCountry, countries }: 
             name="cv"
             type="file"
             accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
-            className="block w-full text-sm text-gray-700 file:mr-4 file:px-4 file:py-2 file:rounded file:border-0 file:bg-gray-100 file:font-semibold hover:file:bg-gray-200"
+            className="block w-full text-sm text-gray-700 file:me-4 file:px-4 file:py-2 file:rounded file:border-0 file:bg-gray-100 file:font-semibold hover:file:bg-gray-200"
           />
         </div>
 

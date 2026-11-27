@@ -158,7 +158,7 @@ export default function ShopClient({
               type="button"
               onClick={() => selectPack(pack)}
               aria-pressed={isSelected}
-              className={`text-left rounded-lg border-2 p-5 transition-colors ${
+              className={`text-start rounded-lg border-2 p-5 transition-colors ${
                 isSelected
                   ? 'border-[#38B6FF] bg-[#38B6FF]/5'
                   : 'border-gray-200 hover:border-gray-300'

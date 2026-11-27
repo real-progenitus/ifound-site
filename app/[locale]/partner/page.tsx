@@ -72,7 +72,7 @@ export default function Partner() {
       <div className="w-full h-full min-h-screen bg-[#38B6FF] overflow-hidden flex flex-col min-[400px]:block min-[400px]:relative transition-all duration-500 ease-in-out">
         {/* Navigation */}
         <SiteNav align="start" links={[
-          { href: '/', label: 'Home' },
+          { href: '/', label: nav('home') },
           { href: '/about', label: nav('aboutUs') },
           { href: '/privacy', label: nav('privacyPolicy') }
         ]} />
@@ -104,7 +104,7 @@ export default function Partner() {
                   </div>
                   <button 
                     onClick={() => setShowError(false)}
-                    className="ml-4 hover:bg-red-600 rounded p-1 transition-colors"
+                    className="ms-4 hover:bg-red-600 rounded p-1 transition-colors"
                   >
                     <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
@@ -125,7 +125,7 @@ export default function Partner() {
                   </div>
                   <button 
                     onClick={() => setShowNotification(false)}
-                    className="ml-4 hover:bg-[#2FA5EE] rounded p-1 transition-colors"
+                    className="ms-4 hover:bg-[#2FA5EE] rounded p-1 transition-colors"
                   >
                     <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />

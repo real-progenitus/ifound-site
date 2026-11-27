@@ -1,5 +1,7 @@
 {
   "nav": {
+    "home": "Home",
+    "map": "Kaart",
     "aboutUs": "Over ons",
     "privacyPolicy": "Privacybeleid",
     "becomePartner": "Word partner",

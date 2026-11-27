@@ -1,5 +1,7 @@
 {
   "nav": {
+    "home": "Főoldal",
+    "map": "Térkép",
     "aboutUs": "Rólunk",
     "privacyPolicy": "Adatvédelmi szabályzat",
     "becomePartner": "Legyél partner",

@@ -24,7 +24,7 @@ export default function CategoryFilter({ selected, onSelect }: CategoryFilterPro
   const t = useTranslations('map');
 
   return (
-    <div className="absolute top-[60px] left-0 right-0 z-[1000] px-4">
+    <div className="absolute top-[60px] start-0 end-0 z-[1000] px-4">
       <div className="flex gap-2 overflow-x-auto no-scrollbar py-1 justify-center">
         {CATEGORIES.map((cat) => {
           const isActive = selected === cat.filterValue;

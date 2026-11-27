@@ -22,12 +22,12 @@ export default function Home({ params }: { params: Promise<{ locale: string }> }
           { href: '/about', label: nav('aboutUs') },
           { href: '/privacy', label: nav('privacyPolicy') },
           { href: '/partner', label: nav('becomePartner') },
-          { href: '/map', label: 'Map' }
+          { href: '/map', label: nav('map') }
         ]} />
 
         {/* Mobile Content */}
         <main className="pt-10 pb-4 flex-1 flex flex-col justify-center min-[600px]:hidden transition-all duration-500 ease-in-out">
-          <div className="text-left w-full mx-auto px-14 transition-all duration-500 ease-in-out">
+          <div className="text-start w-full mx-auto px-14 transition-all duration-500 ease-in-out">
             <h1 className="font-black leading-tight text-white uppercase text-3xl transition-all duration-500 ease-in-out">
               {t('title')}
             </h1>
@@ -63,7 +63,7 @@ export default function Home({ params }: { params: Promise<{ locale: string }> }
         {/* Desktop Layout */}
         <div className="hidden min-[600px]:block w-full min-h-screen relative overflow-hidden transition-all duration-500 ease-in-out">
           <div className="h-full min-h-screen flex items-center justify-between px-6 min-[500px]:px-8 md:px-12 lg:px-16 xl:px-20 gap-4 min-[500px]:gap-6 md:gap-8 lg:gap-12 xl:gap-16 max-w-[1600px] mx-auto transition-all duration-500 ease-in-out">
-            <div className="text-left flex-1 max-w-[600px] z-10 flex-shrink-0 transition-all duration-500 ease-in-out">
+            <div className="text-start flex-1 max-w-[600px] z-10 flex-shrink-0 transition-all duration-500 ease-in-out">
               <h1 className="font-black leading-tight text-white uppercase text-2xl min-[500px]:text-3xl min-[600px]:text-4xl md:text-5xl lg:text-6xl xl:text-7xl transition-all duration-500 ease-in-out">
                 {t('title')}
               </h1>

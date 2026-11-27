@@ -16,7 +16,7 @@ export default function About({ params }: { params: Promise<{ locale: string }> 
       <div className="w-full h-full min-h-screen bg-[#38B6FF] overflow-hidden flex flex-col min-[400px]:block min-[400px]:relative transition-all duration-500 ease-in-out">
         {/* Navigation */}
         <SiteNav links={[
-          { href: '/', label: 'Home' },
+          { href: '/', label: nav('home') },
           { href: '/privacy', label: nav('privacyPolicy') },
           { href: '/partner', label: nav('becomePartner') }
         ]} />
@@ -32,7 +32,7 @@ export default function About({ params }: { params: Promise<{ locale: string }> 
 
               <div className="space-y-4">
                 <h2 className="text-2xl font-bold mt-8">{t('gettingStartedTitle')}</h2>
-                <ol className="list-decimal list-inside space-y-3 ml-2">
+                <ol className="list-decimal list-inside space-y-3 ms-2">
                   <li>{t('gettingStarted1')}</li>
                   <li>{t('gettingStarted2')}</li>
                   <li>{t('gettingStarted3')}</li>
@@ -42,7 +42,7 @@ export default function About({ params }: { params: Promise<{ locale: string }> 
 
               <div className="space-y-4">
                 <h2 className="text-2xl font-bold mt-8">{t('reportingLostTitle')}</h2>
-                <ol className="list-decimal list-inside space-y-3 ml-2">
+                <ol className="list-decimal list-inside space-y-3 ms-2">
                   <li>{t('reportingLost1')}</li>
                   <li>{t('reportingLost2')}</li>
                   <li>{t('reportingLost3')}</li>
@@ -52,7 +52,7 @@ export default function About({ params }: { params: Promise<{ locale: string }> 
 
               <div className="space-y-4">
                 <h2 className="text-2xl font-bold mt-8">{t('findingLostTitle')}</h2>
-                <ol className="list-decimal list-inside space-y-3 ml-2">
+                <ol className="list-decimal list-inside space-y-3 ms-2">
                   <li>{t('findingLost1')}</li>
                   <li>{t('findingLost2')}</li>
                   <li>{t('findingLost3')}</li>
@@ -61,7 +61,7 @@ export default function About({ params }: { params: Promise<{ locale: string }> 
 
               <div className="space-y-4">
                 <h2 className="text-2xl font-bold mt-8">{t('tipsTitle')}</h2>
-                <ol className="list-decimal list-inside space-y-3 ml-2">
+                <ol className="list-decimal list-inside space-y-3 ms-2">
                   <li>{t('tips1')}</li>
                   <li>{t('tips2')}</li>
                   <li>{t('tips3')}</li>

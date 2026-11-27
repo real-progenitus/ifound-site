@@ -46,7 +46,7 @@ export default async function ProfilePage({ params }: { params: Promise<{ uid: s
       <div className="w-full h-full min-h-screen bg-[#38B6FF] overflow-hidden flex flex-col min-[400px]:block min-[400px]:relative transition-all duration-500 ease-in-out">
         {/* Navigation */}
         <SiteNav links={[
-          { href: '/', label: 'Home' },
+          { href: '/', label: nav('home') },
           { href: '/about', label: nav('aboutUs') },
           { href: '/contact', label: nav('contacts') }
         ]} />

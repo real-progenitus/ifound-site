@@ -834,5 +834,5 @@ export default function GoogleMap({
     }
   }, [partners, renderedPartnerIds, ready, zoom]);
 
-  return <div ref={containerRef} className="w-full h-full md:rounded-2xl" />;
+  return <div ref={containerRef} dir="ltr" className="w-full h-full md:rounded-2xl" />;
 }

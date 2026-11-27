@@ -38,7 +38,7 @@ export default async function JobsPage({ params }: PageProps) {
     <div className="min-h-screen font-sans">
       <div className="w-full min-h-screen bg-[#38B6FF] flex flex-col">
         <SiteNav align="start" links={[
-          { href: '/', label: 'Home' },
+          { href: '/', label: nav('home') },
           { href: '/about', label: nav('aboutUs') },
           { href: '/partner', label: nav('becomePartner') },
         ]} />
@@ -63,7 +63,7 @@ export default async function JobsPage({ params }: PageProps) {
                       {pick(job.location, locale)} · {pick(job.employmentType, locale)}
                     </p>
                     <p className="mt-3 text-gray-700">{pick(job.summary, locale)}</p>
-                    <span className="inline-block mt-4 font-semibold text-[#38B6FF]">{t('viewJob')} →</span>
+                    <span className="inline-block mt-4 font-semibold text-[#38B6FF]">{t('viewJob')} <span className="inline-block rtl:-scale-x-100">→</span></span>
                   </Link>
                 ))
               )}

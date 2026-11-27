@@ -53,7 +53,7 @@ export default function AppDownloadModal({ open, onClose }: AppDownloadModalProp
         <button
           type="button"
           onClick={onClose}
-          className="absolute right-4 top-4 flex h-9 w-9 items-center justify-center rounded-full text-white transition-colors hover:bg-white/10"
+          className="absolute end-4 top-4 flex h-9 w-9 items-center justify-center rounded-full text-white transition-colors hover:bg-white/10"
           aria-label={t('close')}
         >
           <svg className="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -62,7 +62,7 @@ export default function AppDownloadModal({ open, onClose }: AppDownloadModalProp
         </button>
 
         <div className="font-[var(--font-geist-sans)] text-center">
-          <h2 className="mx-auto max-w-[340px] pr-8 text-[24px] font-medium tracking-[-0.03em] text-white sm:text-[31px] sm:leading-[1.08]">
+          <h2 className="mx-auto max-w-[340px] pe-8 text-[24px] font-medium tracking-[-0.03em] text-white sm:text-[31px] sm:leading-[1.08]">
             {t('downloadTitle')}
           </h2>
 

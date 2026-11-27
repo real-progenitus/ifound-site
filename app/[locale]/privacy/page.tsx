@@ -15,7 +15,7 @@ export default function Privacy({ params }: { params: Promise<{ locale: string }
       <div className="w-full h-full min-h-screen bg-[#38B6FF] overflow-hidden flex flex-col min-[400px]:block min-[400px]:relative transition-all duration-500 ease-in-out">
         {/* Navigation */}
         <SiteNav align="start" links={[
-          { href: '/', label: 'Home' },
+          { href: '/', label: nav('home') },
           { href: '/about', label: nav('aboutUs') },
           { href: '/partner', label: nav('becomePartner') }
         ]} />

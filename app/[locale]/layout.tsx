@@ -1,7 +1,7 @@
 import { notFound } from 'next/navigation';
 import { hasLocale, NextIntlClientProvider } from 'next-intl';
 import { getMessages, setRequestLocale } from 'next-intl/server';
-import { routing } from '@/routing';
+import { routing, RTL_LOCALES } from '@/routing';
 import { fontClassName } from '../fonts';
 import { ShopAvailabilityProvider } from '../components/ShopAvailability';
 import { FirstTouchRecorder } from '../components/FirstTouchRecorder';
@@ -36,7 +36,7 @@ export default async function LocaleLayout({
   const messages = await getMessages();
 
   return (
-    <html lang={locale} suppressHydrationWarning>
+    <html lang={locale} dir={RTL_LOCALES.has(locale) ? 'rtl' : 'ltr'} suppressHydrationWarning>
       <body className={fontClassName}>
         <NextIntlClientProvider locale={locale} messages={messages}>
           <FirstTouchRecorder />

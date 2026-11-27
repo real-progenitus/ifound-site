@@ -46,7 +46,7 @@ function Section({ title, items, locale }: { title: string; items?: Localized[];
   return (
     <section>
       <h2 className="text-2xl font-bold mt-10 mb-3">{title}</h2>
-      <ul className="list-disc pl-6 space-y-2">
+      <ul className="list-disc ps-6 space-y-2">
         {items.map((item, i) => (
           <li key={i}>{pick(item, locale)}</li>
         ))}
@@ -68,7 +68,7 @@ export default async function JobPage({ params }: PageProps) {
     <div className="min-h-screen font-sans">
       <div className="w-full min-h-screen bg-[#38B6FF] flex flex-col">
         <SiteNav align="start" links={[
-          { href: '/', label: 'Home' },
+          { href: '/', label: nav('home') },
           { href: '/jobs', label: nav('jobs') },
           { href: '/about', label: nav('aboutUs') },
         ]} />
@@ -109,7 +109,7 @@ export default async function JobPage({ params }: PageProps) {
                 <h2 className="text-2xl font-black mb-2">{t('closedTitle')}</h2>
                 <p className="text-gray-700">{t('closedBody')}</p>
                 <Link href="/jobs" className="inline-block mt-4 font-semibold text-[#38B6FF] hover:text-[#2FA5EE]">
-                  {t('backToJobs')} →
+                  {t('backToJobs')} <span className="inline-block rtl:-scale-x-100">→</span>
                 </Link>
               </div>
             )}

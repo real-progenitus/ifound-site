@@ -296,7 +296,7 @@ export default function LeafletMap({ posts, partners, regionCounters, categoryFi
           display: none !important;
         }
       `}</style>
-      <div ref={containerRef} className="w-full h-full" />
+      <div ref={containerRef} dir="ltr" className="w-full h-full" />
     </>
   );
 }

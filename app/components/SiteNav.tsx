@@ -71,7 +71,7 @@ export default function SiteNav({
 
       <Link
         href="/"
-        className="hidden min-[600px]:flex absolute top-4 left-8 z-10 items-center gap-1"
+        className="hidden min-[600px]:flex absolute top-4 start-8 z-10 items-center gap-1"
       >
         <img
           src="/favicon.png"
@@ -87,8 +87,8 @@ export default function SiteNav({
       <div
         className={
           align === 'start'
-            ? 'hidden min-[600px]:flex absolute top-8 right-8 z-10 gap-6 items-start'
-            : 'hidden min-[600px]:flex absolute top-8 right-8 z-10 gap-6 items-center'
+            ? 'hidden min-[600px]:flex absolute top-8 end-8 z-10 gap-6 items-start'
+            : 'hidden min-[600px]:flex absolute top-8 end-8 z-10 gap-6 items-center'
         }
       >
         {allLinks.map((link) => (

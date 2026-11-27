@@ -45,7 +45,7 @@ const PostCard = forwardRef<HTMLDivElement, PostCardProps>(({ post, isSelected, 
         }`}
       >
         {/* Image */}
-        <div className="w-[120px] self-stretch overflow-hidden rounded-l-xl bg-gray-100 shrink-0">
+        <div className="w-[120px] self-stretch overflow-hidden rounded-s-xl bg-gray-100 shrink-0">
           {post.images && post.images.length > 0 ? (
             <img src={post.images[0]} alt={post.title} className="w-full h-full object-cover" />
           ) : (
@@ -78,7 +78,7 @@ const PostCard = forwardRef<HTMLDivElement, PostCardProps>(({ post, isSelected, 
         </div>
 
         {/* Chevron */}
-        <div className="shrink-0 self-center pr-3">
+        <div className="shrink-0 self-center pe-3">
           <svg className="w-4 h-4 text-[#ccc]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
           </svg>
@@ -86,7 +86,7 @@ const PostCard = forwardRef<HTMLDivElement, PostCardProps>(({ post, isSelected, 
 
         {/* Crown badge for promoted posts */}
         {post.isPromoted && (
-          <div className="absolute top-0 right-0 w-7 h-7 rounded-bl-xl bg-[#F5A623] flex items-center justify-center">
+          <div className="absolute top-0 end-0 w-7 h-7 rounded-es-xl bg-[#F5A623] flex items-center justify-center">
             <FontAwesomeIcon icon={faCrown} className="w-3 h-3 text-white" />
           </div>
         )}
@@ -124,7 +124,7 @@ const PostCard = forwardRef<HTMLDivElement, PostCardProps>(({ post, isSelected, 
 
         {/* Lost / Found badge */}
         <span
-          className={`absolute top-2 left-2 text-white text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wide ${
+          className={`absolute top-2 start-2 text-white text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wide ${
             post.type === 'Lost' ? 'bg-[#FF5449]' : 'bg-[#009DE0]'
           }`}
         >
@@ -136,7 +136,7 @@ const PostCard = forwardRef<HTMLDivElement, PostCardProps>(({ post, isSelected, 
 
       {/* Crown badge for promoted posts — outside image div so card's overflow-hidden clips corner */}
       {post.isPromoted && (
-        <div className="absolute top-0 right-0 w-8 h-8 rounded-bl-xl bg-[#F5A623] flex items-center justify-center">
+        <div className="absolute top-0 end-0 w-8 h-8 rounded-es-xl bg-[#F5A623] flex items-center justify-center">
           <FontAwesomeIcon icon={faCrown} className="w-3.5 h-3.5 text-white" />
         </div>
       )}

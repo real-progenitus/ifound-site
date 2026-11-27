@@ -28,7 +28,7 @@ vi.mock('next-intl/middleware', () => ({
 // middleware under test actually uses.
 vi.mock('@/routing', () => ({
   routing: {
-    locales: ['en', 'pt', 'es', 'fr', 'it', 'de', 'hu', 'el', 'tr', 'pl', 'ro', 'nl'],
+    locales: ['en', 'pt', 'es', 'fr', 'it', 'de', 'hu', 'el', 'tr', 'pl', 'ro', 'nl', 'hi', 'ur'],
     defaultLocale: 'en',
     localePrefix: 'as-needed',
   },

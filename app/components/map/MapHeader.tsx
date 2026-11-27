@@ -100,7 +100,7 @@ export default function MapHeader({ searchValue, onSearchChange, onFlyTo, catego
       {/* ===== MOBILE: fixed transparent overlay ===== */}
       <div
         id="mobile-map-header"
-        className="md:hidden fixed top-0 left-0 right-0 z-[1000]"
+        className="md:hidden fixed top-0 start-0 end-0 z-[1000]"
         style={{ paddingTop: 'env(safe-area-inset-top)' }}
       >
         {/* Row 1: hamburger + search */}
@@ -118,29 +118,29 @@ export default function MapHeader({ searchValue, onSearchChange, onFlyTo, catego
               onChange={(e) => { onSearchChange(e.target.value); geocode(e.target.value); }}
               onFocus={() => results.length > 0 && setShowResults(true)}
               placeholder={t('searchPlaceholder')}
-              className="w-full pl-5 pr-11 py-3 rounded-full bg-white shadow-md text-base text-[#3A3B3E] placeholder:text-[#999] focus:outline-none focus:ring-2 focus:ring-[#009DE0]/40 transition-colors"
+              className="w-full ps-5 pe-11 py-3 rounded-full bg-white shadow-md text-base text-[#3A3B3E] placeholder:text-[#999] focus:outline-none focus:ring-2 focus:ring-[#009DE0]/40 transition-colors"
             />
             {searchValue ? (
               <button
                 onClick={() => { onSearchChange(''); setResults([]); setShowResults(false); }}
-                className="absolute right-3 top-1/2 -translate-y-1/2 text-[#999] hover:text-[#555]"
+                className="absolute end-3 top-1/2 -translate-y-1/2 text-[#999] hover:text-[#555]"
               >
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
                 </svg>
               </button>
             ) : (
-              <div className="absolute right-3 top-1/2 -translate-y-1/2 text-[#999]">
+              <div className="absolute end-3 top-1/2 -translate-y-1/2 text-[#999]">
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
                 </svg>
               </div>
             )}
             {showResults && (
-              <div className="absolute top-full mt-1 left-0 right-0 bg-white rounded-xl shadow-lg overflow-hidden z-[2000]">
+              <div className="absolute top-full mt-1 start-0 end-0 bg-white rounded-xl shadow-lg overflow-hidden z-[2000]">
                 {results.map((r, i) => (
                   <button key={i} onClick={() => handleSelect(r)}
-                    className="w-full text-left px-4 py-3 text-sm text-[#3A3B3E] hover:bg-gray-50 border-b border-gray-100 last:border-0 flex items-center gap-2">
+                    className="w-full text-start px-4 py-3 text-sm text-[#3A3B3E] hover:bg-gray-50 border-b border-gray-100 last:border-0 flex items-center gap-2">
                     <svg className="w-4 h-4 text-[#999] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
@@ -161,7 +161,7 @@ export default function MapHeader({ searchValue, onSearchChange, onFlyTo, catego
               <button
                 key={cat.key}
                 onClick={() => onCategorySelect(isActive ? null : cat.filterValue)}
-                className={`flex items-center gap-1 pl-1.5 pr-2.5 py-1 rounded-full text-sm font-[550] whitespace-nowrap shrink-0 transition-colors shadow-md ${
+                className={`flex items-center gap-1 ps-1.5 pe-2.5 py-1 rounded-full text-sm font-[550] whitespace-nowrap shrink-0 transition-colors shadow-md ${
                   isActive ? 'bg-black text-white' : 'bg-white text-[#3A3B3E]'
                 }`}
               >
@@ -196,7 +196,7 @@ export default function MapHeader({ searchValue, onSearchChange, onFlyTo, catego
               <LanguageSwitcher />
             </div>
             {([
-              { href: '/', label: 'Home' },
+              { href: '/', label: nav('home') },
               { href: '/about', label: nav('aboutUs') },
               { href: '/faqs', label: nav('faqs') },
               { href: '/contact', label: nav('contacts') },
@@ -219,7 +219,7 @@ export default function MapHeader({ searchValue, onSearchChange, onFlyTo, catego
       <header
         className={`hidden md:flex z-[1000] h-28 items-center justify-between px-8 transition-colors ${
           fullScreenMap
-            ? 'absolute top-0 left-0 right-0 bg-transparent'
+            ? 'absolute top-0 start-0 end-0 bg-transparent'
             : 'w-full shrink-0 bg-[#38B6FF] border-b border-[#2AA8F0] shadow-sm'
         }`}
       >
@@ -241,29 +241,29 @@ export default function MapHeader({ searchValue, onSearchChange, onFlyTo, catego
               onChange={(e) => { onSearchChange(e.target.value); geocode(e.target.value); }}
               onFocus={() => results.length > 0 && setShowResults(true)}
               placeholder={t('searchPlaceholder')}
-              className="w-full pl-5 pr-11 py-3 rounded-full border border-gray-200 bg-gray-50 text-base text-[#3A3B3E] placeholder:text-[#999] focus:outline-none focus:ring-2 focus:ring-[#009DE0]/40 focus:bg-white transition-colors"
+              className="w-full ps-5 pe-11 py-3 rounded-full border border-gray-200 bg-gray-50 text-base text-[#3A3B3E] placeholder:text-[#999] focus:outline-none focus:ring-2 focus:ring-[#009DE0]/40 focus:bg-white transition-colors"
             />
             {searchValue ? (
               <button
                 onClick={() => { onSearchChange(''); setResults([]); setShowResults(false); }}
-                className="absolute right-3 top-1/2 -translate-y-1/2 text-[#999] hover:text-[#555]"
+                className="absolute end-3 top-1/2 -translate-y-1/2 text-[#999] hover:text-[#555]"
               >
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
                 </svg>
               </button>
             ) : (
-              <div className="absolute right-3 top-1/2 -translate-y-1/2 text-[#999]">
+              <div className="absolute end-3 top-1/2 -translate-y-1/2 text-[#999]">
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
                 </svg>
               </div>
             )}
             {showResults && (
-              <div className="absolute top-full mt-1 left-0 right-0 bg-white rounded-xl shadow-lg overflow-hidden z-[2000]">
+              <div className="absolute top-full mt-1 start-0 end-0 bg-white rounded-xl shadow-lg overflow-hidden z-[2000]">
                 {results.map((r, i) => (
                   <button key={i} onClick={() => handleSelect(r)}
-                    className="w-full text-left px-4 py-3 text-sm text-[#3A3B3E] hover:bg-gray-50 border-b border-gray-100 last:border-0 flex items-center gap-2">
+                    className="w-full text-start px-4 py-3 text-sm text-[#3A3B3E] hover:bg-gray-50 border-b border-gray-100 last:border-0 flex items-center gap-2">
                     <svg className="w-4 h-4 text-[#999] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
@@ -296,7 +296,7 @@ export default function MapHeader({ searchValue, onSearchChange, onFlyTo, catego
             </button>
 
             {filterOpen && (
-              <div className="absolute top-full right-0 mt-2 bg-white rounded-2xl shadow-xl z-[2000] p-4 w-[420px] max-w-[calc(100vw-2rem)]">
+              <div className="absolute top-full end-0 mt-2 bg-white rounded-2xl shadow-xl z-[2000] p-4 w-[420px] max-w-[calc(100vw-2rem)]">
                 <div className="flex items-center justify-between mb-3">
                   <h4 className="text-[14px] font-bold text-[#2A2B2E]">{t('category')}</h4>
                   {categoryFilter && (

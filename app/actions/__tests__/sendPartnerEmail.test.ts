@@ -32,7 +32,7 @@ vi.mock('@/lib/api-guard', () => ({
 // is needed here.
 vi.mock('@/routing', () => ({
   routing: {
-    locales: ['en', 'pt', 'es', 'fr', 'it', 'de', 'hu', 'el', 'tr', 'pl', 'ro', 'nl'],
+    locales: ['en', 'pt', 'es', 'fr', 'it', 'de', 'hu', 'el', 'tr', 'pl', 'ro', 'nl', 'hi', 'ur'],
     defaultLocale: 'en',
   },
 }));

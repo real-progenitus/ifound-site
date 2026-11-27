@@ -52,7 +52,7 @@ export default async function ShopPage() {
   }
 
   const links = [
-    { href: '/', label: 'Home' },
+    { href: '/', label: nav('home') },
     { href: '/about', label: nav('aboutUs') },
     { href: '/faqs', label: nav('faqs') },
   ];

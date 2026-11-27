@@ -23,7 +23,9 @@ export default function LanguageSwitcher() {
         { code: 'tr', flag: '🇹🇷', label: 'Türkçe' },
         { code: 'pl', flag: '🇵🇱', label: 'Polski' },
         { code: 'ro', flag: '🇷🇴', label: 'Română' },
-        { code: 'nl', flag: '🇳🇱', label: 'Nederlands' }
+        { code: 'nl', flag: '🇳🇱', label: 'Nederlands' },
+        { code: 'hi', flag: '🇮🇳', label: 'हिन्दी' },
+        { code: 'ur', flag: '🇵🇰', label: 'اردو' }
     ];
 
     const currentLocaleData = locales.find(loc => loc.code === currentLocale);
@@ -67,7 +69,7 @@ export default function LanguageSwitcher() {
             </button>
 
             {isOpen && (
-                <div className="absolute top-full right-0 mt-2 bg-white rounded-lg shadow-lg overflow-hidden min-w-[140px] max-[599px]:min-w-[180px] z-50">
+                <div className="absolute top-full end-0 mt-2 bg-white rounded-lg shadow-lg overflow-hidden min-w-[140px] max-[599px]:min-w-[180px] z-50">
                     {locales.map((locale) => {
                         const isActive = currentLocale === locale.code;
                         return (

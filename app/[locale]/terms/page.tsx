@@ -38,7 +38,7 @@ export default async function TermsPage({ params }: { params: Promise<{ locale: 
         <SiteNav
           align="start"
           links={[
-            { href: '/', label: 'Home' },
+            { href: '/', label: nav('home') },
             { href: '/privacy', label: nav('privacyPolicy') },
             { href: '/contact', label: nav('contacts') },
           ]}

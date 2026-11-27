@@ -466,7 +466,7 @@ export default function MapView() {
             when fully expanded; otherwise the category pill row would clip
             into the top of the sheet on real devices. */}
         <div
-          className="md:hidden absolute bottom-0 left-0 right-0 z-[1100] bg-white rounded-t-2xl shadow-[0_-4px_20px_rgba(0,0,0,0.12)] overflow-hidden flex flex-col"
+          className="md:hidden absolute bottom-0 start-0 end-0 z-[1100] bg-white rounded-t-2xl shadow-[0_-4px_20px_rgba(0,0,0,0.12)] overflow-hidden flex flex-col"
           style={{
             height: dragHeight !== null
               ? `${dragHeight}px`
