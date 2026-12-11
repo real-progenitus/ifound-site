@@ -59,7 +59,7 @@ export const DIAL_CODES: Record<string, string> = {
  */
 const LOCALE_COUNTRY: Record<string, string> = {
   en: 'PT', pt: 'PT', es: 'ES', fr: 'FR', it: 'IT', de: 'DE', hu: 'HU',
-  el: 'GR', tr: 'TR', pl: 'PL', ro: 'RO', nl: 'NL', hi: 'IN', ur: 'PK',
+  el: 'GR', tr: 'TR', pl: 'PL', ro: 'RO', nl: 'NL', hi: 'IN', ur: 'PK', et: 'EE',
 };
 
 export function defaultPhoneCountry(visitorCountry: string | null, locale: string): string {

@@ -44,8 +44,8 @@ function fail(code: ErrorCode, status: number) {
  */
 function stripeLocale(
   locale: string
-): 'auto' | 'en' | 'pt' | 'es' | 'fr' | 'it' | 'de' | 'hu' | 'el' | 'tr' | 'pl' | 'ro' | 'nl' {
-  const supported = ['en', 'pt', 'es', 'fr', 'it', 'de', 'hu', 'el', 'tr', 'pl', 'ro', 'nl'] as const;
+): 'auto' | 'en' | 'pt' | 'es' | 'fr' | 'it' | 'de' | 'hu' | 'el' | 'tr' | 'pl' | 'ro' | 'nl' | 'et' {
+  const supported = ['en', 'pt', 'es', 'fr', 'it', 'de', 'hu', 'el', 'tr', 'pl', 'ro', 'nl', 'et'] as const;
   const match = supported.find((l) => l === locale);
   return match ?? 'auto';
 }

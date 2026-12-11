@@ -65,6 +65,7 @@ export const JOBS: Job[] = [
       nl: 'Community Specialist',
       hi: 'कम्युनिटी स्पेशलिस्ट',
       ur: 'کمیونٹی اسپیشلسٹ',
+      et: 'Kogukonnaspetsialist',
     },
     location: {
       en: 'Remote',
@@ -81,6 +82,7 @@ export const JOBS: Job[] = [
       nl: 'Op afstand',
       hi: 'रिमोट',
       ur: 'ریموٹ',
+      et: 'Kaugtöö',
     },
     employmentType: {
       en: 'Flexible hours',
@@ -97,6 +99,7 @@ export const JOBS: Job[] = [
       nl: 'Flexibele uren',
       hi: 'लचीले घंटे',
       ur: 'لچکدار اوقات',
+      et: 'Paindlik tööaeg',
     },
     summary: {
       en: 'Help people find what they lost by bringing iFound to Facebook lost and found groups.',
@@ -113,6 +116,7 @@ export const JOBS: Job[] = [
       nl: 'Help mensen terugvinden wat ze kwijt zijn door iFound onder de aandacht te brengen in Facebookgroepen voor verloren en gevonden voorwerpen.',
       hi: 'Facebook के खोया-पाया ग्रुप्स में iFound को पहुँचाकर लोगों को उनकी खोई चीज़ें ढूँढने में मदद करें।',
       ur: 'Facebook کے گمشدہ اور ملی چیزوں کے گروپس میں iFound کو متعارف کرا کے لوگوں کی ان کی کھوئی ہوئی چیزیں ڈھونڈنے میں مدد کریں۔',
+      et: 'Aita inimestel kaotatut leida, tutvustades iFoundi Facebooki kadunud ja leitud asjade gruppides.',
     },
     description: {
       en: 'iFound, the lost and found platform that connects people searching for lost items, pets and vehicles, is growing its team.\n\nWe are looking for responsible, proactive people for a digital outreach role. The work consists of engaging with posts in Facebook lost and found groups, introducing iFound to users who could benefit from the platform.\n\nIf you are looking for a flexible opportunity and want to join an innovative, growing project, apply below. We will be happy to walk you through the role and explain the conditions.',
@@ -129,6 +133,7 @@ export const JOBS: Job[] = [
       nl: 'iFound, het platform voor verloren en gevonden voorwerpen dat mensen verbindt die op zoek zijn naar verloren spullen, dieren en voertuigen, breidt het team uit.\n\nWe zoeken verantwoordelijke en proactieve mensen voor een functie in digitale promotie. Je reageert op berichten in Facebookgroepen voor verloren en gevonden voorwerpen en laat gebruikers die er baat bij hebben kennismaken met iFound.\n\nZoek je een flexibele kans en wil je deel uitmaken van een innovatief, groeiend project? Solliciteer hieronder. We vertellen je graag meer over de functie en de voorwaarden.',
       hi: 'iFound, खोई चीज़ें, पालतू जानवर और वाहन ढूँढ रहे लोगों को जोड़ने वाला खोया-पाया प्लेटफ़ॉर्म, अपनी टीम बढ़ा रहा है।\n\nहम एक डिजिटल आउटरीच भूमिका के लिए ज़िम्मेदार और पहल करने वाले लोग ढूँढ रहे हैं। इस काम में Facebook के खोया-पाया ग्रुप्स की पोस्ट पर जुड़ना और उन उपयोगकर्ताओं को iFound से परिचित कराना शामिल है जिन्हें इस प्लेटफ़ॉर्म से फ़ायदा हो सकता है।\n\nअगर आप लचीला मौक़ा ढूँढ रहे हैं और एक नए, बढ़ते प्रोजेक्ट से जुड़ना चाहते हैं, तो नीचे आवेदन करें। हमें आपको भूमिका और शर्तें समझाने में ख़ुशी होगी।',
       ur: 'iFound، گمشدہ چیزیں، پالتو جانور اور گاڑیاں ڈھونڈنے والے لوگوں کو جوڑنے والا پلیٹ فارم، اپنی ٹیم بڑھا رہا ہے۔\n\nہم ایک ڈیجیٹل آؤٹ ریچ عہدے کے لیے ذمہ دار اور متحرک لوگوں کی تلاش میں ہیں۔ اس کام میں Facebook کے گمشدہ اور ملی چیزوں کے گروپس کی پوسٹس پر حصہ لینا اور ان صارفین کو iFound سے متعارف کرانا شامل ہے جنہیں اس پلیٹ فارم سے فائدہ ہو سکتا ہے۔\n\nاگر آپ لچکدار موقع کی تلاش میں ہیں اور ایک نئے، بڑھتے ہوئے پراجیکٹ کا حصہ بننا چاہتے ہیں تو نیچے درخواست دیں۔ ہمیں آپ کو عہدے اور شرائط کی تفصیل بتانے میں خوشی ہو گی۔',
+      et: 'iFound, kadunud ja leitud asjade platvorm, mis viib kokku inimesed, kes otsivad kadunud esemeid, lemmikloomi ja sõidukeid, laiendab oma meeskonda.\n\nOtsime vastutustundlikke ja proaktiivseid inimesi digitaalse kogukonnatöö rolli. Töö seisneb Facebooki kadunud ja leitud asjade gruppide postitustele reageerimises ja iFoundi tutvustamises kasutajatele, kellele platvormist kasu võiks olla.\n\nKui otsid paindlikku võimalust ja soovid liituda uuendusliku, kasvava projektiga, kandideeri allpool. Tutvustame sulle hea meelega rolli ja selgitame tingimusi.',
     },
     responsibilities: [
       {
@@ -146,6 +151,7 @@ export const JOBS: Job[] = [
         nl: 'Facebookgroepen voor verloren en gevonden voorwerpen volgen en nieuwe berichten over verloren of gevonden spullen, dieren en voertuigen opmerken',
         hi: 'Facebook पर खोया-पाया ग्रुप्स फ़ॉलो करना और खोई या मिली चीज़ों, पालतू जानवरों और वाहनों की नई पोस्ट पर नज़र रखना',
         ur: 'Facebook پر گمشدہ اور ملی چیزوں کے گروپس فالو کرنا اور گمشدہ یا ملی چیزوں، پالتو جانوروں اور گاڑیوں کی نئی پوسٹس پر نظر رکھنا',
+        et: 'Jälgida Facebooki kadunud ja leitud asjade gruppe ning märgata uusi postitusi kadunud või leitud esemete, lemmikloomade ja sõidukite kohta',
       },
       {
         en: 'Reply to posts with helpful, friendly comments that show how iFound can help',
@@ -162,6 +168,7 @@ export const JOBS: Job[] = [
         nl: 'Op berichten reageren met behulpzame, vriendelijke opmerkingen die laten zien hoe iFound kan helpen',
         hi: 'पोस्ट पर मददगार और दोस्ताना कमेंट करना जो बताएँ कि iFound कैसे मदद कर सकता है',
         ur: 'پوسٹس پر مددگار اور دوستانہ تبصرے کرنا جو بتائیں کہ iFound کیسے مدد کر سکتا ہے',
+        et: 'Vastata postitustele abivalmite ja sõbralike kommentaaridega, mis näitavad, kuidas iFound aidata saab',
       },
       {
         en: 'Invite people to publish their case on iFound so it reaches more people nearby',
@@ -178,6 +185,7 @@ export const JOBS: Job[] = [
         nl: 'Mensen uitnodigen hun melding op iFound te plaatsen, zodat die meer mensen in de buurt bereikt',
         hi: 'लोगों को iFound पर अपना मामला पोस्ट करने के लिए बुलाना, ताकि वह आस-पास के और लोगों तक पहुँचे',
         ur: 'لوگوں کو iFound پر اپنا معاملہ پوسٹ کرنے کی دعوت دینا تاکہ وہ آس پاس کے مزید لوگوں تک پہنچے',
+        et: 'Kutsuda inimesi oma juhtumit iFoundis avaldama, et see jõuaks rohkemate lähedal elavate inimesteni',
       },
       {
         en: "Represent iFound with a respectful, human tone that follows each group's rules",
@@ -194,6 +202,7 @@ export const JOBS: Job[] = [
         nl: 'iFound vertegenwoordigen met een menselijke, respectvolle toon en de regels van elke groep volgen',
         hi: 'हर ग्रुप के नियमों का पालन करते हुए सम्मानजनक, इंसानी लहजे में iFound का प्रतिनिधित्व करना',
         ur: 'ہر گروپ کے قواعد کی پابندی کرتے ہوئے باعزت اور انسانی لہجے میں iFound کی نمائندگی کرنا',
+        et: 'Esindada iFoundi lugupidavalt ja inimlikult, järgides iga grupi reegleid',
       },
       {
         en: 'Share feedback on what works and what users ask for',
@@ -210,6 +219,7 @@ export const JOBS: Job[] = [
         nl: 'Feedback delen over wat werkt en waar gebruikers om vragen',
         hi: 'यह बताना कि क्या काम करता है और उपयोगकर्ता क्या माँगते हैं',
         ur: 'یہ بتانا کہ کیا کام کرتا ہے اور صارفین کیا مانگتے ہیں',
+        et: 'Jagada tagasisidet selle kohta, mis toimib ja mida kasutajad küsivad',
       },
     ],
     requirements: [
@@ -228,6 +238,7 @@ export const JOBS: Job[] = [
         nl: 'Verantwoordelijk en proactief, en in staat zelfstandig te werken',
         hi: 'ज़िम्मेदार और पहल करने वाले, अपने दम पर काम करने में सक्षम',
         ur: 'ذمہ دار اور متحرک، خود مختاری سے کام کرنے کے قابل',
+        et: 'Vastutustundlik ja proaktiivne, suudad töötada iseseisvalt',
       },
       {
         en: 'Comfortable using Facebook and social media every day',
@@ -244,6 +255,7 @@ export const JOBS: Job[] = [
         nl: 'Dagelijks vertrouwd met Facebook en social media',
         hi: 'रोज़ Facebook और सोशल मीडिया इस्तेमाल करने में सहज',
         ur: 'روزانہ Facebook اور سوشل میڈیا استعمال کرنے میں مہارت',
+        et: 'Kasutad igapäevaselt vabalt Facebooki ja sotsiaalmeediat',
       },
       {
         en: 'Good written communication, with care and empathy for people who lost something',
@@ -260,6 +272,7 @@ export const JOBS: Job[] = [
         nl: 'Goede schriftelijke communicatie, met zorg en empathie voor mensen die iets kwijt zijn',
         hi: 'अच्छा लिखित संवाद, कुछ खो चुके लोगों के प्रति परवाह और सहानुभूति के साथ',
         ur: 'اچھی تحریری صلاحیت، اور کچھ کھو دینے والے لوگوں کے لیے ہمدردی اور خیال',
+        et: 'Hea kirjalik suhtlusoskus ning hoolivus ja empaatia inimeste vastu, kes on midagi kaotanud',
       },
       {
         en: "Fluent in the language of the groups you'll work in",
@@ -276,6 +289,7 @@ export const JOBS: Job[] = [
         nl: 'Vloeiend in de taal van de groepen waarin je actief bent',
         hi: 'जिन ग्रुप्स में आप काम करेंगे, उनकी भाषा में धाराप्रवाह',
         ur: 'جن گروپس میں آپ کام کریں گے ان کی زبان پر عبور',
+        et: 'Räägid vabalt nende gruppide keelt, kus tegutsed',
       },
       {
         en: 'A computer or smartphone with internet access',
@@ -292,6 +306,7 @@ export const JOBS: Job[] = [
         nl: 'Een computer of smartphone met internettoegang',
         hi: 'इंटरनेट वाला कंप्यूटर या स्मार्टफ़ोन',
         ur: 'انٹرنیٹ والا کمپیوٹر یا اسمارٹ فون',
+        et: 'Arvuti või nutitelefon internetiühendusega',
       },
     ],
     niceToHave: [
@@ -310,6 +325,7 @@ export const JOBS: Job[] = [
         nl: 'Ervaring met communitymanagement, klantenservice of digitale marketing',
         hi: 'कम्युनिटी मैनेजमेंट, कस्टमर सपोर्ट या डिजिटल मार्केटिंग का अनुभव',
         ur: 'کمیونٹی مینجمنٹ، کسٹمر سپورٹ یا ڈیجیٹل مارکیٹنگ کا تجربہ',
+        et: 'Kogemus kogukonnajuhtimise, klienditoe või digiturunduse alal',
       },
       {
         en: 'Already active in Facebook groups in your area',
@@ -326,6 +342,7 @@ export const JOBS: Job[] = [
         nl: 'Al actief in Facebookgroepen in je regio',
         hi: 'अपने इलाक़े के Facebook ग्रुप्स में पहले से सक्रिय',
         ur: 'اپنے علاقے کے Facebook گروپس میں پہلے سے فعال',
+        et: 'Oled juba aktiivne oma piirkonna Facebooki gruppides',
       },
     ],
     offer: [
@@ -344,6 +361,7 @@ export const JOBS: Job[] = [
         nl: 'Flexibele uren die passen bij je agenda',
         hi: 'आपके समय के हिसाब से लचीले घंटे',
         ur: 'آپ کے شیڈول کے مطابق لچکدار اوقات',
+        et: 'Paindlik tööaeg, mis sobib sinu ajakavaga',
       },
       {
         en: 'Remote work',
@@ -360,6 +378,7 @@ export const JOBS: Job[] = [
         nl: 'Werken op afstand',
         hi: 'रिमोट काम',
         ur: 'ریموٹ کام',
+        et: 'Kaugtöö',
       },
       {
         en: 'A place in an innovative, growing project',
@@ -376,6 +395,7 @@ export const JOBS: Job[] = [
         nl: 'Deel uitmaken van een innovatief, groeiend project',
         hi: 'एक नए, बढ़ते प्रोजेक्ट में जगह',
         ur: 'ایک نئے، بڑھتے ہوئے پراجیکٹ میں جگہ',
+        et: 'Koht uuenduslikus, kasvavas projektis',
       },
       {
         en: 'Work with a real impact: helping people get back what matters to them',
@@ -392,6 +412,7 @@ export const JOBS: Job[] = [
         nl: 'Werk met echte impact: mensen helpen terugkrijgen wat voor hen belangrijk is',
         hi: 'असली असर वाला काम: लोगों को उनकी ज़रूरी चीज़ें वापस दिलाने में मदद करना',
         ur: 'حقیقی اثر والا کام: لوگوں کو ان کی اہم چیزیں واپس دلانے میں مدد کرنا',
+        et: 'Tõelise mõjuga töö: aitad inimestel saada tagasi see, mis on neile oluline',
       },
     ],
   },

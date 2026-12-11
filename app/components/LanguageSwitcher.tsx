@@ -25,7 +25,8 @@ export default function LanguageSwitcher() {
         { code: 'ro', flag: '🇷🇴', label: 'Română' },
         { code: 'nl', flag: '🇳🇱', label: 'Nederlands' },
         { code: 'hi', flag: '🇮🇳', label: 'हिन्दी' },
-        { code: 'ur', flag: '🇵🇰', label: 'اردو' }
+        { code: 'ur', flag: '🇵🇰', label: 'اردو' },
+        { code: 'et', flag: '🇪🇪', label: 'Eesti' }
     ];
 
     const currentLocaleData = locales.find(loc => loc.code === currentLocale);
